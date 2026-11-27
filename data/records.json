@@ -111,5 +111,44 @@
       "queue": "complaints",
       "origin": "phone"
     }
+  ],
+  "shiftNotices": [
+    {
+      "id": "shift-down-1",
+      "shift": "noon",
+      "removes": [
+        "qiu"
+      ],
+      "at": "2027-02-01T11:56:00Z"
+    }
+  ],
+  "agreedCallbacks": [
+    {
+      "id": "promise-1",
+      "ticket": "issue-1",
+      "shift": "noon",
+      "at": "2027-02-01T11:46:00Z"
+    },
+    {
+      "id": "promise-2",
+      "ticket": "issue-2",
+      "shift": "noon",
+      "at": "2027-02-01T11:49:00Z"
+    },
+    {
+      "id": "promise-3",
+      "ticket": "issue-3",
+      "shift": "noon",
+      "at": "2027-02-01T11:51:00Z"
+    }
+  ],
+  "billingProofs": [
+    {
+      "id": "proof-b9",
+      "client": "member-09",
+      "account": "U019",
+      "proof": "receipt-m9",
+      "at": "2027-02-01T12:01:05Z"
+    }
   ]
 }

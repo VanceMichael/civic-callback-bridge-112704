@@ -25,6 +25,26 @@ test("班表引用真实技能且共享号码保留不同凭条", () => {
     "shifts",
     "agents",
     "agents"
+  ],
+  [
+    "shiftNotices",
+    "shift",
+    "shifts"
+  ],
+  [
+    "agreedCallbacks",
+    "ticket",
+    "intakes"
+  ],
+  [
+    "agreedCallbacks",
+    "shift",
+    "shifts"
+  ],
+  [
+    "billingProofs",
+    "client",
+    "customers"
   ]
 ]) {
     const ids = new Set(data[related].map((row) => row.id));
