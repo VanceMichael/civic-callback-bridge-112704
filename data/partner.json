@@ -1,0 +1,75 @@
+{
+  "routes": [
+    {
+      "method": "PUT",
+      "path": "/calls/cb-line-1",
+      "replies": [
+        {
+          "drop": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/calls/cb-line-1",
+      "replies": [
+        {
+          "status": 200,
+          "body": {
+            "number": "cb-line-1",
+            "state": "dialling"
+          }
+        },
+        {
+          "status": 200,
+          "body": {
+            "number": "cb-line-1",
+            "state": "answered"
+          }
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/calls/cb-line-1",
+      "replies": [
+        {
+          "status": 204
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/calls/cb-line-2",
+      "replies": [
+        {
+          "status": 202,
+          "body": {
+            "number": "cb-line-2",
+            "state": "waiting"
+          }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event": "e-answer",
+      "number": "cb-line-1",
+      "state": "answered",
+      "occurredAt": "2027-02-01T12:01:10Z"
+    },
+    {
+      "event": "e-dial",
+      "number": "cb-line-1",
+      "state": "dialling",
+      "occurredAt": "2027-02-01T12:01:00Z"
+    },
+    {
+      "event": "e-end",
+      "number": "cb-line-1",
+      "state": "ended",
+      "occurredAt": "2027-02-01T12:01:12Z"
+    }
+  ]
+}

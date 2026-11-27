@@ -1,0 +1,115 @@
+{
+  "queues": [
+    {
+      "id": "general",
+      "skill": "general"
+    },
+    {
+      "id": "billing",
+      "skill": "billing"
+    },
+    {
+      "id": "complaints",
+      "skill": "complaints"
+    }
+  ],
+  "agents": [
+    {
+      "id": "lin",
+      "skills": [
+        "general",
+        "billing"
+      ]
+    },
+    {
+      "id": "bo",
+      "skills": [
+        "general",
+        "complaints"
+      ]
+    },
+    {
+      "id": "qiu",
+      "skills": [
+        "billing"
+      ]
+    },
+    {
+      "id": "an",
+      "skills": [
+        "complaints"
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "id": "noon",
+      "from": "2027-02-01T12:00:00Z",
+      "to": "2027-02-01T12:30:00Z",
+      "agents": [
+        "lin",
+        "bo",
+        "qiu"
+      ],
+      "reserved": {
+        "billing": 1,
+        "general": 1
+      }
+    },
+    {
+      "id": "late",
+      "from": "2027-02-01T12:30:00Z",
+      "to": "2027-02-01T13:00:00Z",
+      "agents": [
+        "lin",
+        "an"
+      ],
+      "reserved": {
+        "complaints": 1
+      },
+      "lendable": true
+    }
+  ],
+  "customers": [
+    {
+      "id": "walkin-01",
+      "contact": "desk-11",
+      "proof": "receipt-k4"
+    },
+    {
+      "id": "member-09",
+      "contact": "desk-11",
+      "proof": "receipt-m9",
+      "account": "U019"
+    },
+    {
+      "id": "member-10",
+      "contact": "desk-22",
+      "proof": "receipt-m0",
+      "account": "U020"
+    }
+  ],
+  "intakes": [
+    {
+      "id": "issue-1",
+      "client": "walkin-01",
+      "at": "2027-02-01T11:45:00Z",
+      "queue": "general",
+      "origin": "phone"
+    },
+    {
+      "id": "issue-2",
+      "client": "member-09",
+      "at": "2027-02-01T11:47:00Z",
+      "queue": "billing",
+      "origin": "web"
+    },
+    {
+      "id": "issue-3",
+      "client": "member-10",
+      "at": "2027-02-01T11:48:00Z",
+      "queue": "complaints",
+      "origin": "phone"
+    }
+  ]
+}
